@@ -1,0 +1,5 @@
+{
+  "name": "Life OS",
+  "description": "A comprehensive personal management system for tracking habits, tasks, goals, and daily reflections with detailed analytics.",
+  "requestFramePermissions": ["camera"]
+}
